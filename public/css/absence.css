@@ -1,0 +1,187 @@
+/* Full white background */
+body {
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+main {
+  max-width: calc(100% - 200px);
+  padding: 20px;
+  margin-left: 200px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.sidebar.close + main {
+  margin-left: 60px;
+  max-width: calc(100% - 60px);
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-left: 150px; /* Memberikan ruang untuk sidebar */
+  width: calc(100% - 130px); /* Mengatur lebar kontainer untuk mengisi sisa layar */
+  box-sizing: border-box; /* Padding dihitung dalam lebar elemen */
+  min-height: 100vh; /* Memastikan kontainer mengambil minimal seluruh tinggi layar */
+  margin-top: 20px; /* Mengurangi jarak dari atas, lebih dekat ke navbar */
+  overflow-y: auto; /* Memungkinkan kontainer di-scroll secara vertikal */
+}
+
+h1, #absence-form h2 {
+  color: #333;
+}
+
+h1 {
+  margin-bottom: 10px; /* Mengurangi margin bawah untuk judul */
+  font-size: 1.5em; /* Mengurangi ukuran font judul */
+}
+
+#absence-list {
+  margin-bottom: 50px;
+  margin-left: 20px;
+}
+
+.table-responsive {
+  max-height: 400px; /* Atur sesuai kebutuhan */
+  overflow-y: auto; /* Memungkinkan tabel di-scroll secara vertikal */
+}
+
+table {
+  width: calc(100% - 40px); /* Mengurangi lebar tabel agar ada ruang di sekitar tabel */
+  border-collapse: collapse;
+  margin-top: 10px; /* Mengurangi jarak atas tabel */
+  font-size: 12px;
+  background-color: #fcfdfe; /* Tabel background color */
+  color: black;
+  margin-left: 20px; /* Memberikan sedikit jarak dari sisi kiri */
+}
+
+table th, table td {
+  padding: 6px;
+  border: 1px solid #ddd;
+}
+
+table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  background-color: #5CB0E3;
+  color: #333;
+}
+
+table td {
+  text-align: center;
+}
+
+.button-container, .btn {
+  margin-top: 5px;
+}
+
+button, .btn {
+  padding: 6px 10px;
+  font-size: 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-right: 5px;
+  transition: background-color 0.3s ease;
+}
+
+
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: #f8f9fa;
+  padding: 0%px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(247, 245, 245, 0.1);
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+  text-align: left;
+}
+
+form input, form select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+form input[type="submit"], form button[type="submit"] {
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form input[type="submit"]:hover, form button[type="submit"]:hover {
+  background-color: #555;
+}
+
+form button {
+  padding: 10px 20px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #555;
+}
+
+.form-group {
+  text-align: left;
+}
+
+table img {
+  display: inline-block;
+}
+
+form img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+  border-radius: 50%;
+}
+
+/* Styling untuk tombol Add Absence */
+.btn-primary {
+  background-color: #5CB0E3;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #4b9db6;
+}
+
+/* Tambahkan aturan CSS untuk tombol edit dan delete */
+.btn-edit {
+  background-color: #ffc107;
+  color: #fff;
+}
+
+.btn-edit:hover {
+  background-color: #e0a800;
+  color: #fff;
+}
+
+

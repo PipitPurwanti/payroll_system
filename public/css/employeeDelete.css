@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-image: url('images/bckg.png'); /* Path to your background image */
+    background-size: cover; /* Ensure the image covers the entire background */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent the image from repeating */
+    font-family: 'Times New Roman', Times, serif, sans-serif; /* Set a default font */
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    display: flex;
+  }
+  
+  .sidebar {
+    width: 200px;
+    background-color: #f4f4f4;
+    padding: 15px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  }
+  
+  .navbar {
+    width: 100%;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .navbar ul, .sidebar ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .navbar ul li, .sidebar ul li {
+    display: inline;
+    margin-right: 10px;
+  }
+  
+  .main-content {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent background for readability */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+  }
+  
+  .form-delete p {
+    text-align: center;
+  }
+  
+  .form-delete ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .form-delete ul li {
+    margin: 10px 0;
+  }
+  
+  /* Set a style for the delete button */
+  .btn-danger {
+    background-color: #dc3545;
+    color: white;
+    padding: 15px 20px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+    font-size: 16px;
+  }
+  
+  .btn-danger:hover {
+    opacity: 1;
+  }  

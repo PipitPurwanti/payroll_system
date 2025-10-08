@@ -1,0 +1,125 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+}
+
+main {
+    padding: 20px;
+    margin-left: 180px; /* Sesuaikan dengan lebar sidebar */
+    max-height: calc(100vh - 60px); /* Adjust according to your header height */
+    overflow-y: auto; /* Enable vertical scrolling */
+}
+
+/* Header Styles */
+/* CSS untuk header agar judul berada di tengah */
+.header {
+    display: flex;
+    justify-content: center; /* Pusatkan konten secara horizontal */
+    align-items: center; /* Pusatkan konten secara vertikal */
+    margin-bottom: 20px;
+    position: relative; /* Menjaga posisi relatif untuk elemen lain dalam header */
+}
+
+.header h2 {
+    margin: 20px;
+    font-size: 28px; /* Ukuran font yang disesuaikan */
+    text-align: center; /* Pastikan teks berada di tengah */
+}
+
+.header .btn {
+    position: absolute; /* Posisi absolut untuk menjaga tombol di sudut kanan */
+    right: 0; /* Letakkan tombol di sudut kanan */
+    text-decoration: none;
+    padding: 8px 15px; /* Padding tombol yang disesuaikan */
+    border-radius: 5px;
+    color: #fff;
+    font-size: 12px; /* Ukuran font yang disesuaikan */
+}
+
+.header .btn-success {
+    background-color: #28a745;
+}
+
+
+/* Table Styles */
+.table-container {
+    overflow-x: auto; /* Enable horizontal scrolling for the table if necessary */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 12px; /* Default font size for table */
+}
+
+table th, table td {
+    border: 1px solid #dee2e6;
+    padding: 8px; /* Reduced padding */
+    text-align: left;
+    font-size: 12px; /* Font size for table data */
+}
+
+table th {
+    background-color: #6caff2;
+    font-size: 12px; /* Font size for headers */
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    padding: 8px 12px; /* Adjusted button padding */
+    border-radius: 3px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 12px; /* Adjusted font size */
+    text-align: center;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #ffffff;
+}
+
+.btn-warning:hover {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    color: #fff;
+}
+
+form {
+    display: inline-block;
+    margin: 0;
+}
+
+form button {
+    padding: 8px 12px; /* Adjusted button padding */
+    border-radius: 3px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 12px; /* Adjusted font size */
+    background-color: #dc3545;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #c82333; /* Darker red on hover */
+}

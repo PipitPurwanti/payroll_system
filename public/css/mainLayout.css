@@ -1,0 +1,11 @@
+body {
+    min-height: 100vh;
+    background-color:var(--body-color);
+    transition: var(--tran-05);
+    z-index: 100;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: rgb(249, 249, 249);
+    margin-top: 0px;
+}

@@ -1,0 +1,106 @@
+html, body {
+  height: 100%; /* Pastikan html dan body mengambil 100% tinggi */
+  margin: 0; /* Hilangkan margin default */
+  padding: 0; /* Hilangkan padding default */
+  overflow-y: auto; /* Mengizinkan gulir vertikal */
+}
+
+.main-wrapper {
+  min-height: 100vh; /* Pastikan elemen utama memiliki tinggi minimum 100vh */
+  padding: 20px; /* Padding untuk elemen utama */
+  box-sizing: border-box; /* Memastikan padding dihitung dalam total tinggi */
+}
+
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4; /* Light background color */
+  margin: 0; /* Remove default margin */
+  padding: 20px; /* Add padding around the body */
+}
+
+/* Header Styles */
+header {
+  text-align: center; /* Center the header text */
+  margin-bottom: 20px; /* Space below the header */
+}
+
+h1 {
+  font-size: 24px; /* Larger font size for the heading */
+  color: #333; /* Dark color for the text */
+}
+
+/* Main Content Styles */
+main {
+  background-color: #fff; /* White background for the form */
+  padding: 20px; /* Padding inside the form */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+  max-width: 600px; /* Limit max width of the form */
+  margin: auto; /* Center the form horizontally */
+}
+
+/* Form Group Styling */
+.form-group {
+  margin-bottom: 20px; /* Space between form groups */
+}
+
+/* Label Styling */
+label {
+  display: block; /* Block display for labels */
+  margin-bottom: 5px; /* Space below labels */
+  font-weight: bold; /* Bold labels */
+  color: #555; /* Gray color for the labels */
+}
+
+/* Input Styling */
+input[type="text"],
+input[type="file"] {
+  width: 100%; /* Full width for inputs */
+  padding: 10px; /* Padding inside inputs */
+  border: 1px solid #ddd; /* Light border */
+  border-radius: 5px; /* Rounded corners */
+  font-size: 16px; /* Font size */
+  transition: border-color 0.3s; /* Transition for focus effect */
+}
+
+/* Focus Effect for Inputs */
+input[type="text"]:focus,
+input[type="file"]:focus {
+  border-color: #007bff; /* Blue border on focus */
+}
+
+/* Button Styling */
+button {
+  padding: 10px 20px; /* Padding inside button */
+  background-color: #007bff; /* Blue background */
+  color: white; /* White text */
+  border: none; /* Remove border */
+  border-radius: 5px; /* Rounded corners */
+  cursor: pointer; /* Pointer cursor on hover */
+  font-size: 16px; /* Font size */
+  transition: background-color 0.3s; /* Transition for hover effect */
+}
+
+/* Button Hover Effect */
+button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Error Message Styling */
+.text-danger {
+  color: red; /* Red color for error messages */
+  font-size: 14px; /* Font size for error messages */
+  margin-top: 5px; /* Space above error messages */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  main {
+      padding: 15px; /* Reduce padding for smaller screens */
+  }
+
+  button {
+      width: 100%; /* Full width for buttons on smaller screens */
+  }
+}

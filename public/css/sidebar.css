@@ -1,0 +1,136 @@
+/* CSS Sidebar */
+
+:root {
+  --light: #f6f6f9;
+  --primary: #1689fc;
+  --light-primary: #15ff00;
+  --grey: #eee;
+  --dark-grey: #aaaaaa;
+  --dark: #363949;
+  --light-danger: #f68794;
+  --warning: #fed800eb;
+  --light-warning: #f303bf;
+  --success: #00e800e6;
+  --light-success: #02f8f8;
+  --contract: rgb(255, 0, 123);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--grey); /* Atur warna background */
+}
+
+.bx {
+  font-size: 1.7rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style-type: none; /* Menghapus bullet atau titik pada item list */
+}
+
+.sidebar {
+  position: fixed; /* Memastikan sidebar tetap di posisi tetap */
+  top: 0;
+  left: 0;
+  background-color: var(--light);
+  width: 200px; /* Lebar sidebar */
+  height: 100%;
+  z-index: 3; /* Z-index lebih tinggi dari gambar */
+  overflow-x: hidden;
+  scrollbar-width: none;
+  box-shadow: 0 2px 10px var(--grey);
+  transition: all 0.3s ease-in;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar::-webkit-scrollbar {
+  display: none;
+}
+
+.sidebar.close {
+  width: 60px;
+}
+
+.sidebar .logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  color: var(--dark);
+  z-index: 1;
+  margin: 0 2rem;
+}
+
+.sidebar .logo img {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sidebar .side-menu {
+  width: 100%;
+  margin-top: 1.5rem;
+}
+
+.sidebar .side-menu li {
+  margin: 0.5rem 0;
+  height: 3rem;
+  background-color: transparent;
+}
+
+.sidebar .side-menu li.active {
+  border-left: var(--success) 6px solid;
+  background: var(--dark);
+  transition: all 0.3s ease-in;
+}
+
+.sidebar .side-menu li a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* Pusatkan konten secara horizontal */
+  padding-left: 20px; /* Tambahkan padding kiri */
+  font-size: 1rem;
+  white-space: nowrap;
+  overflow-x: hidden;
+  transition: all 0.3s ease;
+  color: var(--dark);
+}
+
+.sidebar .side-menu li.active a {
+  color: var(--success);
+}
+
+.sidebar.close .side-menu li a {
+  width: calc(80px - 12px);
+  transition: all 0.3s ease-in;
+}
+
+.sidebar .side-menu li a .icon {
+  width: 24px; /* Ukuran ikon, sesuaikan dengan kebutuhan */
+  height: 24px;
+  margin-right: 10px; /* Jarak antara ikon dan teks */
+  vertical-align: middle; /* Untuk memastikan ikon sejajar dengan teks */
+}
+
+.sidebar.close .logo img {
+  width: 100%;
+}
+
+.side-menu li a.logout {
+  color: var(--danger);
+}

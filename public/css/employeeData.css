@@ -1,0 +1,129 @@
+/* Full white background */
+body {
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  overflow: hidden; /* Prevent body scroll, only main will scroll */
+}
+
+main {
+  max-width: calc(100% - 200px); /* Adjust width to accommodate sidebar */
+  padding: 20px;
+  margin-left: 200px; /* Adjust left margin to accommodate sidebar */
+  background-color: #ffffff;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  height: calc(100vh - 40px); /* Adjust height to fit within the viewport */
+  overflow-y: auto; /* Enable vertical scroll */
+}
+
+.sidebar.close + main {
+  margin-left: 60px; /* Adjust left margin when sidebar is closed */
+  max-width: calc(100% - 60px); /* Adjust width when sidebar is closed */
+}
+
+.table-container {
+  max-height: 500px; /* Set a fixed height for the table container */
+  overflow-y: auto; /* Enable vertical scroll for the table container */
+}
+
+/* Reduced size of the table and its content */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 12px; /* Default font size for table */
+}
+
+/* Make header text smaller and more refined */
+table th {
+  padding: 6px; /* Reduced padding */
+  font-size: 12px; /* Font size for headers */
+  font-weight: 600;
+  text-transform: uppercase;
+  background-color: #5CB0E3;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+/* Refine table body text size */
+table td {
+  padding: 6px; /* Reduced padding */
+  font-size: 12px; /* Font size for table data */
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+table img {
+  width: 50px; /* Smaller image size */
+  height: auto; /* Maintain aspect ratio */
+}
+
+/* Button styling */
+.button-container {
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+/* General button styles */
+button, .btn {
+  padding: 6px 10px; /* Adjusted button padding */
+  font-size: 12px; /* Font size for buttons */
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+  background-color: #ffc107;
+}
+
+.link-group a:hover {
+  text-decoration: underline;
+}
+
+.link-group {
+  display: flex;
+  justify-content: center;
+}
+
+.btn-primary:hover {
+  background-color: #e3ded0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 5px 10px;
+  text-align: center;
+  border: none;
+  background: #ffc107;
+  color: #fff;
+  cursor: pointer;
+  margin: 2px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-edit {
+  background-color: #ffc107; /* Green color for edit button */
+}
+
+.btn-delete {
+  background-color: #dc3545; /* Red color for delete button */
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  main {
+    margin-left: 60px; /* Adjust left margin for smaller screens */
+    max-width: calc(100% - 60px); /* Adjust width for smaller screens */
+  }
+
+  .sidebar.close + main {
+    margin-left: 0;
+    max-width: 100%; /* Full width when sidebar is closed */
+  }
+}

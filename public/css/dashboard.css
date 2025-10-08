@@ -1,0 +1,173 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif; /* Gunakan font yang bersih */
+}
+
+/* Menambahkan gambar latar belakang dengan transparansi */
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  margin-left: 200px;
+  background-image: url('/images/dashboard3.png'); /* Ganti dengan path gambar Anda */
+  background-size: cover; /* Gambar memenuhi seluruh latar belakang */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  padding: 20px;
+}
+
+/* Box yang lebih transparan dan lebih jelas */
+.dashboard-content {
+  padding: 20px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  background-color: rgba(255, 255, 255, 0.5); /* Lebih transparan */
+  border-radius: 10px; /* Agar lebih halus */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Tambahkan bayangan untuk kedalaman */
+}
+
+.welcome-box {
+  background-color: rgba(255, 255, 255, 0.4); /* Transparansi lebih tinggi */
+  border: none;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Menambahkan bayangan */
+  border-radius: 10px; /* Agar sudut lebih halus */
+}
+
+.welcome-box h2, .welcome-box h3 {
+  color: rgb(78, 79, 82);
+}
+
+.profile-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.profile-photo {
+  width: 30%; /* Make each photo take up 30% width */
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.5); /* Semi-transparent background */
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add depth */
+}
+
+.profile-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px; /* Rounded corners for photos */
+}
+
+.summary-cards {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.4); /* Transparansi lebih tinggi */
+  border: none;
+  padding: 20px;
+  text-align: center;
+  width: 30%;
+  transition: transform 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Bayangan untuk memberikan kedalaman */
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-header {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #fbc02d;
+}
+
+.card-value {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Styling untuk elemen waktu yang berbentuk bulat */
+.clock-circle {
+  width: 100px;
+  height: 100px;
+  background-color: rgba(25, 118, 210, 0.2); /* Biru muda dengan transparansi */
+  border-radius: 50%; /* Membuat lingkaran */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1976d2;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Tambahkan bayangan */
+}
+
+#current-time {
+  font-size: 16px; /* Match font size with the date */
+  font-weight: bold; /* Keep the bold style */
+  color: #333; /* Use a dark color for readability */
+  padding: 10px; /* Add padding for spacing */
+  background-color: rgba(255, 255, 255, 0.4); /* Semi-transparent background for consistency */
+  border-radius: 8px; /* Slightly rounded corners */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+  display: inline-block; /* Ensure it behaves like a block for padding */
+}
+
+.info-section {
+  display: flex;
+  justify-content: space-between;
+}
+
+.info-box {
+  background-color: rgba(255, 255, 255, 0.4); /* Transparansi lebih tinggi */
+  border: none;
+  padding: 20px;
+  text-align: center;
+  width: 32%;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Menambahkan bayangan */
+}
+
+#calendar {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#calendar th, #calendar td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+#calendar th {
+  background-color: #bbdefb;
+  font-weight: bold;
+}
+
+#weather {
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+/* Menambahkan padding agar lebih jelas */
+.card-value {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.5;
+  color: #333;
+  padding: 10px;
+}
+
+

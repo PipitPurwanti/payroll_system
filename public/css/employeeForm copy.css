@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  line-height: 1.6; /* Tambahkan properti ini untuk memberikan jarak antar baris */
+  padding-left: 20px; /* Tambahkan padding kiri untuk menggeser ke kanan */
+  padding-right: 20px; /* Tambahkan padding kanan untuk memberikan jarak di kedua sisi */
+}
+
+.container {
+  margin-top: 50px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+table, th, td {
+  border: 1px solid #ddd;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #c82e2e;
+  color: white; /* Tambahkan properti ini agar teks header berwarna putih */
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}

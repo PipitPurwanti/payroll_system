@@ -1,0 +1,114 @@
+/* Mengatur margin dan padding default */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Menghilangkan scrollbar */
+}
+
+.content {
+  position: relative;
+  width: calc(100% - 260px);
+  left: 260px;
+  transition: all 0.3s ease;
+}
+
+.sidebar.close ~ .content {
+  width: calc(100% - 60px);
+  left: 60px;
+}
+
+.content nav {
+  height: 56px;
+  background-color: var(--light);
+  padding: 0.5rem 1rem; /* Padding untuk navbar */
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Mengatur elemen di kiri dan kanan */
+  gap: 16px; /* Mengurangi gap untuk membuat elemen lebih kompak */
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.content nav a {
+  color: var(--dark);
+}
+
+.content nav .bx.bx-menu {
+  cursor: pointer;
+  color: var(--dark);
+  font-size: 2rem;
+}
+
+.content nav .form-input {
+  display: flex;
+  align-items: center;
+  height: 40px; /* Tinggi untuk form input */
+  flex: 1; /* Menambah flex agar form mengambil ruang yang tersedia */
+}
+
+.content nav .form-input input {
+  flex-grow: 1;
+  padding: 0 12px; /* Padding input */
+  height: 100%;
+  border: 1px solid var(--grey); /* Border untuk input */
+  background-color: white; /* Warna background input */
+  border-radius: 10px 0 0 10px; /* Rounded corners */
+  outline: none;
+  color: var(--dark);
+  font-family: inherit;
+}
+
+.content nav .form-input button {
+  width: 40px; /* Lebar tombol pencarian */
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--grey);
+  color: var(--light);
+  border: none;
+  border-radius: 0 10px 10px 0; /* Rounded corners */
+  cursor: pointer;
+}
+
+.content nav .form-input button img {
+  width: 16px; /* Ukuran ikon pencarian */
+  height: 16px; /* Ukuran ikon pencarian */
+}
+
+.content nav .notification {
+  font-size: 20px;
+  position: relative;
+}
+
+.content nav .notification span {
+  position: absolute;
+  top: -6px;
+  right: 0; /* Posisi badge notifikasi */
+  width: 20px; /* Lebar badge notifikasi */
+  height: 20px; /* Tinggi badge notifikasi */
+  background-color: var(--danger);
+  border-radius: 50%;
+  color: var(--light);
+  border: 2px solid var(--light);
+  font-weight: 700;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Centering badge */
+}
+
+.content nav .profile {
+  display: flex;
+  align-items: center;
+}
+
+.content nav .profile img {
+  width: 32px; /* Ukuran gambar profil */
+  height: 32px; /* Ukuran gambar profil */
+  object-fit: cover;
+  border-radius: 50%; /* Rounded image */
+  border: 2px solid var(--dark-grey); /* Border gambar profil */
+}
